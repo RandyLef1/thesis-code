@@ -2,7 +2,7 @@
 
 > **AI-generated notice:** This README was generated with the assistance of an AI coding agent. Review and update it as the project evolves.
 
-This repository contains a Jupyter notebook that models insurance pricing as a Markov decision process (MDP). It compares an exact value-iteration solution with a reinforcement-learning policy trained using Proximal Policy Optimization (PPO).
+This repository contains a Jupyter notebook that models insurance pricing as a Markov decision process (MDP). 
 
 ## Model overview
 
